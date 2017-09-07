@@ -9,3 +9,5 @@ add_ssffTrackDefinition(emuDBhandle = test_DB,
                          columnName = "fm",
                       fileExtension = "fms")
 ```
+
+* Then we need to edit the emu config file in the database 
