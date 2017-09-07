@@ -1,0 +1,11 @@
+# How to add a formant track to an existing Emu Database:
+
+* First load the db
+* Then add the ssff track and save it to the database
+
+```{r}
+add_ssffTrackDefinition(emuDBhandle = test_DB, 
+                               name = "FORMANTS", 
+                         columnName = "fm",
+                      fileExtension = "fms")
+```
