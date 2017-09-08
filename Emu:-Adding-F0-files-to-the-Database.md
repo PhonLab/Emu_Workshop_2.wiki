@@ -16,7 +16,7 @@ list_ssffTrackDefinitions(test_DB)
 
 ## Adding Fundamental Frequency (F0)
 
-To add F0 files we use the `ksvF0` function that is found in the `wrassp` package. We can then find the parameters using the `formals()` function. This will load all of the available parameters that can be changed.
+To add F0 files we use the `ksvF0` function that is found in the `wrassp` package. We can then find the parameters using the `formals()` function. This will list all of the available parameters that can be changed.
 
 ```{r} 
 F0.params <- formals(wrassp::ksvF0)
