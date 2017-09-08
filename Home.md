@@ -14,3 +14,6 @@ install.packages("emuR")
 ```{r}
 library(emuR)
 ```
+## Emu Database Management
+### Signals
+[Adding F0 Files to an Emu DB](https://github.com/PhonLab/Emu_Workshop_2/wiki/Emu:-Adding-F0-files-to-the-Database)
