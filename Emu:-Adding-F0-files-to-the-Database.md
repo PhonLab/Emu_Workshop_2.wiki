@@ -89,7 +89,7 @@ add_ssffTrackDefinition(emuDBhandle = test_DB,
                         )
 ``` 
 
-This will add an F0 file to each bundle in your database and also add that to the datsbase config file. In order to actually see it when you use the WebApp however, requires an additional step.
+This will add an F0 file to each bundle in your database and also add the F0 signal to the datsbase config file (*_DBconfig.json). In order to actually see the track when you load the DB into the WebApp you must perform an additional step, detailed in the following section.
 
 ## Making Tracks visible in the Emu WebApp
 
@@ -106,7 +106,7 @@ Add the name of the perspective to the database:
 add_perspective(emuDBhandle = test_DB,
 		       name = "Pitch")
 ```
-The set the order of the signals adding in the F0 as well the waveform (OSCI) and spectrogram (SPEC). These can be omitted if they are not needed
+The set the order of the signals adding in the F0 as well the waveform (OSCI) and spectrogram (SPEC). These tracks can be omitted if they are not needed
 
 ```
 set_signalCanvasesOrder(emuDBhandle = test_DB,
