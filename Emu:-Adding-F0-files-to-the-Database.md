@@ -129,4 +129,4 @@ Now we can serve the database so we can check the new perspective;
 ```
 serve(test_DB)
 ```
-
+![screenhot](https://github.com/PhonLab/Emu_Workshop_2/blob/master/Presentation/figures/screenshot2.png)
