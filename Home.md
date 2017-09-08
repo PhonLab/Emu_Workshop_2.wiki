@@ -16,4 +16,5 @@ library(emuR)
 ```
 ## Emu Database Management
 ### Signals
-[Adding F0 Files to an Emu DB](https://github.com/PhonLab/Emu_Workshop_2/wiki/Emu:-Adding-F0-files-to-the-Database)
+[Adding F0 tracks to an Emu DB](https://github.com/PhonLab/Emu_Workshop_2/wiki/Emu:-Adding-F0-files-to-the-Database)
+[Adding Formant tracks to an Emu DB](https://github.com/PhonLab/Emu_Workshop_2/wiki/Emu:-Adding-Formants-to-a-Database)
